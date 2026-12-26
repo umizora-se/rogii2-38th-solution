@@ -1,0 +1,35 @@
+/work*/
+/assets/
+/data/
+/runs/
+/subs/
+.venv/
+__pycache__/
+*.so
+*.pt
+*.pkl
+*.zip
+*.log
+
+# Local credentials and environment settings
+.env
+.env.*
+.kaggle/
+kaggle.json
+access_token
+
+# Competition files, predictions and checkpoints outside the default paths
+*.tif
+*.tiff
+*.png
+*.csv
+*.npz
+*.npy
+*.pth
+*.safetensors
+*.z
+metric.py
+metric_native.rs
+
+# Lists of excluded training wells (well IDs only) belong to the repository
+!configs/exclude_*.csv
